@@ -1,0 +1,27 @@
+#calendar_table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.calendar_weekdays {
+  background-color: ivory;
+  width: 14.28%;
+  font-size: 1em;
+  border: 1px solid gray;
+  padding: 6px 0;
+}
+
+.calendar_dates {
+  text-align: left;
+  vertical-align: top;
+  font-size: 0.8em;
+  padding: 6px;
+  border: 1px dotted gray;
+  background-color: white;
+  height: 70px;
+}
+
+/* ✅ the grey “empty” cells shown in the screenshot */
+.calendar_blank {
+  background-color: rgb(231, 231, 231);
+}
